@@ -1,0 +1,41 @@
+#container{
+    height:560px;
+    width: 560px;
+    border-style: solid;
+    border-color: black;
+    border-width: 1px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.gridSquare{
+    border-style: solid;
+    border-color: black;
+    border-width: 1px;
+    height: 35px;
+    width: 35px;
+    box-sizing: border-box;
+}
+
+.main{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Roboto";
+
+}
+
+button{
+    margin: 15px;
+    padding: 10px;
+    background-color: #cac4ce;
+    border-radius: 15px;
+}
+
+button:hover{
+    background-color: #8d86c9;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
